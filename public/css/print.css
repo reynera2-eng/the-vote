@@ -1,0 +1,150 @@
+@media print {
+
+    /* Hide specific non-printable elements */
+    nav,
+    header,
+    footer,
+    .no-print,
+    button,
+    .hidden-print,
+    .btn,
+    a.btn {
+        display: none !important;
+    }
+
+    /* Reset Body */
+    body {
+        background: white !important;
+        color: black !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-family: 'Times New Roman', Times, serif;
+        /* Professional serif font for reports */
+        font-size: 12pt;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    /* Report Container */
+    .print-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        padding: 20px !important;
+        border: none !important;
+    }
+
+    /* Layout Resets */
+    .py-12 {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    .max-w-7xl,
+    .sm\:px-6,
+    .lg\:px-8 {
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    .bg-white,
+    .dark\:bg-gray-800 {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    /* Content Visibility */
+    .print-only {
+        display: block !important;
+    }
+
+    #chartContainer {
+        page-break-inside: avoid;
+        margin-bottom: 30px;
+        border: 1px solid #333;
+        padding: 20px;
+        background: white !important;
+        /* height auto to fit image */
+        width: 100% !important;
+        max-width: 500px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        position: relative;
+    }
+
+    /* Hide canvas in print, show image */
+    #resultsChart {
+        display: none !important;
+    }
+
+    #chartPrintImage,
+    .print-block {
+        display: block !important;
+    }
+
+    /* Header Styling */
+    .report-header {
+        text-align: center;
+        margin-bottom: 40px;
+        border-bottom: 2px solid black;
+        padding-bottom: 20px;
+    }
+
+    .report-header h1 {
+        font-size: 24pt;
+        font-weight: bold;
+        margin: 0 0 10px 0;
+        text-transform: uppercase;
+    }
+
+    .report-header p {
+        margin: 5px 0;
+        font-size: 11pt;
+        color: #555;
+    }
+
+    /* Table Styling */
+    table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+        margin-top: 20px !important;
+        font-size: 11pt;
+        page-break-inside: auto;
+    }
+
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+
+    th,
+    td {
+        border: 1px solid black !important;
+        padding: 8px 12px !important;
+        text-align: left !important;
+        color: black !important;
+    }
+
+    th {
+        background-color: #f0f0f0 !important;
+        font-weight: bold !important;
+        text-transform: uppercase;
+        font-size: 10pt;
+    }
+
+    /* Page Footer */
+    .report-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 9pt;
+        color: #aaa;
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+        margin-top: 30px;
+    }
+}
